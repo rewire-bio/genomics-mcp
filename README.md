@@ -13,7 +13,13 @@ Genomics MCP is a local [Model Context Protocol](https://modelcontextprotocol.io
 
 It is a research tool. It retrieves and reports data. It does not give clinical interpretation, call variants or draw biological conclusions.
 
-Read the blog article: [Genomics MCP: genomic data access for AI agents](https://www.rewire.it/blog/genomics-mcp/), including an agent case study at the BCL11A enhancer.
+Read the blog article: [Genomics MCP: genomic data access for AI agents](https://rewirebio.io/blog/genomics-mcp/), including an agent case study at the BCL11A enhancer.
+
+> **Release note (`main` vs `v0.1.0`):** synthetic-data protocol lookup (`list_synthetic_protocols`, `describe_synthetic_protocol`, `get_truth_set` for pinned GIAB/HPRC HG002 truth files) and the bounded in-memory HTTP range cache are merged on `main` (and installed by the Claude Code plugin), but are not yet included in the `ghcr.io/rewire-bio/genomics-mcp:0.1.0` container image.
+
+## Rewire ecosystem
+
+Companion repositories in [rewire-bio](https://github.com/rewire-bio): [rewirebio-site](https://github.com/rewire-bio/rewirebio-site) ([rewirebio.io](https://rewirebio.io/)), [rewire-benchmark-data](https://github.com/rewire-bio/rewire-benchmark-data), [rewire-database](https://github.com/rewire-bio/rewire-database) ([benchmarks.rewirebio.io](https://benchmarks.rewirebio.io/)), [rewire-benchmarks](https://github.com/rewire-bio/rewire-benchmarks), [rewire.it](https://github.com/rewire-bio/rewire.it) ([rewirebio.io/blog/](https://rewirebio.io/blog/)), and [rdf-kg-mcp](https://github.com/rewire-bio/rdf-kg-mcp).
 
 ## Who it is for
 
